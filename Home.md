@@ -4,6 +4,7 @@ First, put the script somewhere where it makes sense. I personally have it in ~/
 ## Pseudo Maximize
 Note that with the current implementation you MUST use workspace names that begin with or are equal to the respective workspace number for this to work.
 Also, you need to have jq installed on your system.
+
 In order to toggle the pseudo maximize function by pressing $mod+f use the following command in your config:
 
     bindsym $mod+f exec --no-startup-id "~/.config/i3/scripts/i3-macro toggle_pseudo_maximize"
