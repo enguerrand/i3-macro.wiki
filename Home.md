@@ -19,3 +19,5 @@ In my setup, $mod+t opens a new terminal in horizontal split mode and $mod+k ope
 
     bindsym $mod+t exec --no-startup-id "~/.config/i3/scripts/i3-macro splith_and_exec x-terminal-emulator"
     bindsym $mod+k exec --no-startup-id "~/.config/i3/scripts/i3-macro splitv_and_exec x-terminal-emulator"
+
+Replace x-terminal-emulator in the above example with whatever command you want, this is applicable to any other application as well...
