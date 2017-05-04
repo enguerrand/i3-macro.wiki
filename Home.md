@@ -7,7 +7,8 @@ In order to toggle the pseudo maximize function by pressing $mod+f use the follo
 
     bindsym $mod+f exec --no-startup-id "~/.config/i3/scripts/i3-macro toggle_pseudo_maximize"
 
-This will create a new workspace with an offset of 10 (by default) and move the currently focused container to it. From there, the same command will move the container back to it's original location.
+This will create a new workspace with an offset of 10 (by default), move the currently focused container to it and move the focus there, too. 
+From there, the same command will move the container back to it's original location.
 Note that you can modify the default offset by passing the desired offset to the i3-macro call like so:
 
     bindsym $mod+f exec --no-startup-id "~/.config/i3/scripts/i3-macro toggle_pseudo_maximize 100"
