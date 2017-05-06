@@ -24,3 +24,5 @@ The below config changes this:
     bindsym $mod+Ctrl+Up exec --no-startup-id "~/.config/i3/scripts/i3-macro move_split up 2"
     bindsym $mod+Ctrl+Down exec --no-startup-id "~/.config/i3/scripts/i3-macro move_split down 2"
     bindsym $mod+Ctrl+Left exec --no-startup-id "~/.config/i3/scripts/i3-macro move_split left 2"
+
+Note that there are some border cases where this does not do the right thing. (Still needs some improvement)
