@@ -16,8 +16,9 @@ Note that you can modify the default offset by passing the desired offset to the
     bindsym $mod+f exec --no-startup-id "~/.config/i3/scripts/i3-macro toggle_pseudo_maximize 100"
 
 ## Intuitive Split Move
-I find the resize function counter intuitive as it does not always move the split into the same direction.
-The below config works nicely for me:
+I find the resize function counter intuitive as one keybind does not always move the split into the same direction.
+
+The below config changes this:
 
     bindsym $mod+Ctrl+Right exec --no-startup-id "~/.config/i3/scripts/i3-macro move_split right 2"
     bindsym $mod+Ctrl+Up exec --no-startup-id "~/.config/i3/scripts/i3-macro move_split up 2"
